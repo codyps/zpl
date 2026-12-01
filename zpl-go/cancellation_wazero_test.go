@@ -37,6 +37,7 @@ func TestWazeroInterruptsAndRetiresInstance(t *testing.T) {
 }
 
 func TestWazeroPackageRenderRecoversAfterCancellation(t *testing.T) {
+	installSharedEngine(t, nil)
 	input, err := os.ReadFile("testdata/inputs/graphic.zpl")
 	if err != nil {
 		t.Fatal(err)
