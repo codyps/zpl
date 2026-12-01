@@ -119,7 +119,8 @@ func Render(ctx context.Context, r Request) (Response, error) {
 	shared.mu.Lock()
 	defer shared.mu.Unlock()
 	if shared.e != nil && !shared.e.usable() {
-		_ = shared.e.Close(ctx)
+		// Retirement cleanup must finish even if this request is canceled.
+		_ = shared.e.Close(context.WithoutCancel(ctx))
 		shared.e = nil
 	}
 	if shared.e == nil {

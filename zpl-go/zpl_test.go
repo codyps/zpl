@@ -144,8 +144,35 @@ type retiredBackend struct{ closed bool }
 func (b *retiredBackend) render(context.Context, Request) ([]byte, error) {
 	return nil, errors.New("retired instance used")
 }
-func (b *retiredBackend) close(context.Context) error { b.closed = true; return nil }
-func (b *retiredBackend) retired() bool               { return true }
+func (b *retiredBackend) close(ctx context.Context) error {
+	if err := ctx.Err(); err != nil {
+		return err
+	}
+	b.closed = true
+	return nil
+}
+func (b *retiredBackend) retired() bool { return true }
+
+// installSharedEngine isolates tests that change the shared engine. These
+// tests must run serially with other tests using package-level Render.
+func installSharedEngine(t *testing.T, e *Engine) {
+	t.Helper()
+	shared.mu.Lock()
+	previous := shared.e
+	shared.e = e
+	shared.mu.Unlock()
+	t.Cleanup(func() {
+		shared.mu.Lock()
+		current := shared.e
+		shared.e = previous
+		shared.mu.Unlock()
+		if current != nil {
+			if err := current.Close(context.Background()); err != nil {
+				t.Errorf("close test shared engine: %v", err)
+			}
+		}
+	})
+}
 
 func TestPackageRenderMatchesEngineAndReplacesRetiredEngine(t *testing.T) {
 	ctx := context.Background()
@@ -160,25 +187,22 @@ func TestPackageRenderMatchesEngineAndReplacesRetiredEngine(t *testing.T) {
 		t.Fatal(err)
 	}
 	stale := &retiredBackend{}
-	shared.mu.Lock()
-	previous := shared.e
-	shared.e = &Engine{impl: stale}
-	shared.mu.Unlock()
-	if previous != nil {
-		defer previous.Close(ctx)
+	installSharedEngine(t, &Engine{impl: stale})
+	canceled, cancel := context.WithCancel(ctx)
+	cancel()
+	if _, err := Render(canceled, r); !errors.Is(err, context.Canceled) {
+		t.Fatalf("canceled context with a retired engine: %v", err)
+	}
+	if !stale.closed {
+		t.Fatal("canceled request did not close the retired shared engine")
 	}
 	got, err := Render(ctx, r)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !stale.closed {
-		t.Fatal("retired shared engine was not closed")
-	}
 	if !bytes.Equal(got.Body, want.Body) || got.Width != want.Width || got.Height != want.Height || got.Labels != want.Labels {
 		t.Fatal("package Render differs from Engine.Render")
 	}
-	canceled, cancel := context.WithCancel(ctx)
-	cancel()
 	if _, err = Render(canceled, r); !errors.Is(err, context.Canceled) {
 		t.Fatal("canceled context accepted", err)
 	}
