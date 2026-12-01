@@ -10,8 +10,8 @@ bundles matching shared libraries for its supported platforms.
 ```sh
 cargo build --locked --release -p zpl-c
 cc -std=c11 -Wall -Wextra -Werror -Izpl-c/include zpl-c/examples/render.c \
-  -Ltarget/release -lzpl_c -Wl,-rpath,"$PWD/target/release" -o /tmp/zpl-render-c
-/tmp/zpl-render-c
+  -Ltarget/release -lzpl_c -Wl,-rpath,"$PWD/target/release" -o ./zpl-render-c
+./zpl-render-c
 ```
 
 The example writes `label.png` in the current directory. Adjust the library

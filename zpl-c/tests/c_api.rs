@@ -180,11 +180,22 @@ fn readme_c_blocks(readme: &str) -> Vec<(usize, String)> {
                 blocks.push((index + 1, code.join("\n") + "\n"));
             }
             previous = "";
-        } else if !line.trim().is_empty() {
+        } else {
             previous = line.trim();
         }
     }
     blocks
+}
+
+#[test]
+fn c_readme_skip_marker_requires_adjacency() {
+    let readme = concat!(
+        "<!-- readme-test: skip -->\n",
+        "```c\nexcluded\n```\n",
+        "<!-- readme-test: skip -->\n\n",
+        "```c\nincluded\n```\n",
+    );
+    assert_eq!(readme_c_blocks(readme), vec![(7, "included\n".into())]);
 }
 
 #[test]

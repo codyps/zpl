@@ -83,9 +83,11 @@ API, supported platforms, and build-from-source instructions; see
 | Python | `zplkit` PyPI package | `python -m pip install zplkit` | [`zpl-python/`](zpl-python/README.md) |
 | Swift | `ZPL` Swift package | `https://github.com/codyps/zpl-swift` in SwiftPM | [`zpl-swift/`](zpl-swift/README.md) |
 
-Each example below renders a label and writes `label.png`.
+The examples below render a label and show how to save the output.
 
 ### Rust
+
+Pass an existing output directory to the program, for example with `cargo run -- .`.
 
 ```rust
 use zpl::{
@@ -101,12 +103,18 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     for warning in &document.warnings {
         eprintln!("warning: {warning}");
     }
-    let out = std::env::temp_dir();
+    let out = std::env::args_os().nth(1).map(std::path::PathBuf::from);
+    let write = |name: &str, bytes: Vec<u8>| -> std::io::Result<()> {
+        if let Some(out) = &out {
+            std::fs::write(out.join(name), bytes)?;
+        }
+        Ok(())
+    };
     for (index, scene) in document.labels.iter().enumerate() {
-        std::fs::write(out.join(format!("label-{index}.png")), Png.encode(scene)?)?;
-        std::fs::write(out.join(format!("label-{index}.svg")), Svg.encode(scene)?)?;
+        write(&format!("label-{index}.png"), Png.encode(scene)?)?;
+        write(&format!("label-{index}.svg"), Svg.encode(scene)?)?;
     }
-    std::fs::write(out.join("labels.pdf"), Pdf.encode_pages(&document.labels)?)?;
+    write("labels.pdf", Pdf.encode_pages(&document.labels)?)?;
     Ok(())
 }
 ```
