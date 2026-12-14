@@ -1,0 +1,240 @@
+0 head text/scene 1336 200624898
+0 head text/raster 2536 200578359
+0 head text/total 976 200766271
+0 head bitmap-text/scene 352 201174926
+0 head bitmap-text/raster 1296 200476405
+0 head bitmap-text/total 288 204327410
+0 head barcodes/scene 1424 200788485
+0 head barcodes/raster 2840 200483155
+0 head barcodes/total 976 200716437
+0 head graphics/scene 4528 200045126
+0 head graphics/raster 2752 200211186
+0 head graphics/total 1680 200419559
+0 head go/text/png {"checksum": 22775152, "iterations": 368, "ns": 201945661}
+0 head go/bitmap-text/png {"checksum": 8416904, "iterations": 136, "ns": 200884704}
+0 head go/barcodes/png {"checksum": 28716496, "iterations": 464, "ns": 202509865}
+0 head go/graphics/png {"checksum": 40599184, "iterations": 656, "ns": 201632469}
+0 head go/dense/png {"checksum": 2216016, "iterations": 144, "ns": 200932081}
+0 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2405240}
+0 head node/text/png {"checksum": 37133400, "iterations": 600, "ns": 202398077}
+0 head node/bitmap-text/png {"checksum": 11387576, "iterations": 184, "ns": 204742815}
+0 head node/barcodes/png {"checksum": 34657840, "iterations": 560, "ns": 202832480}
+0 head node/graphics/png {"checksum": 47035640, "iterations": 760, "ns": 200950084}
+0 head node/dense/png {"checksum": 3939584, "iterations": 256, "ns": 205777267}
+0 head node/initialize {"checksum": 1, "iterations": 1, "ns": 14349599}
+1 head node/initialize {"checksum": 1, "iterations": 1, "ns": 11146884}
+1 head node/dense/png {"checksum": 4062696, "iterations": 264, "ns": 205538349}
+1 head node/graphics/png {"checksum": 50501424, "iterations": 816, "ns": 201103975}
+1 head node/barcodes/png {"checksum": 37133400, "iterations": 600, "ns": 200730846}
+1 head node/bitmap-text/png {"checksum": 11387576, "iterations": 184, "ns": 204029905}
+1 head node/text/png {"checksum": 36638288, "iterations": 592, "ns": 202049544}
+1 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2311588}
+1 head go/dense/png {"checksum": 2216016, "iterations": 144, "ns": 202829704}
+1 head go/graphics/png {"checksum": 41094296, "iterations": 664, "ns": 201498428}
+1 head go/barcodes/png {"checksum": 27726272, "iterations": 448, "ns": 201777778}
+1 head go/bitmap-text/png {"checksum": 8416904, "iterations": 136, "ns": 200968090}
+1 head go/text/png {"checksum": 22775152, "iterations": 368, "ns": 202480406}
+1 head graphics/total 1672 200895812
+1 head graphics/raster 2632 200002056
+1 head graphics/scene 4728 200320676
+1 head barcodes/total 992 201384857
+1 head barcodes/raster 2848 200543041
+1 head barcodes/scene 1424 200197370
+1 head bitmap-text/total 280 200876683
+1 head bitmap-text/raster 1144 201270866
+1 head bitmap-text/scene 352 200537652
+1 head text/total 976 201212087
+1 head text/raster 2520 200007569
+1 head text/scene 1392 200267392
+2 head text/scene 1344 200292355
+2 head text/raster 2488 200274523
+2 head text/total 976 200656517
+2 head bitmap-text/scene 360 202352318
+2 head bitmap-text/raster 1312 201011211
+2 head bitmap-text/total 288 203064740
+2 head barcodes/scene 1432 200892392
+2 head barcodes/raster 2912 200346801
+2 head barcodes/total 992 201350221
+2 head graphics/scene 4688 200175834
+2 head graphics/raster 2760 200522215
+2 head graphics/total 1704 200621815
+2 head go/text/png {"checksum": 23270264, "iterations": 376, "ns": 202998240}
+2 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 210304695}
+2 head go/barcodes/png {"checksum": 28716496, "iterations": 464, "ns": 202420225}
+2 head go/graphics/png {"checksum": 41589408, "iterations": 672, "ns": 200534674}
+2 head go/dense/png {"checksum": 2216016, "iterations": 144, "ns": 200212840}
+2 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2389054}
+2 head node/text/png {"checksum": 36638288, "iterations": 592, "ns": 202259138}
+2 head node/bitmap-text/png {"checksum": 11882688, "iterations": 192, "ns": 207705801}
+2 head node/barcodes/png {"checksum": 37628512, "iterations": 608, "ns": 201262790}
+2 head node/graphics/png {"checksum": 51491648, "iterations": 832, "ns": 201802762}
+2 head node/dense/png {"checksum": 4185808, "iterations": 272, "ns": 204524215}
+2 head node/initialize {"checksum": 1, "iterations": 1, "ns": 10374175}
+3 head node/initialize {"checksum": 1, "iterations": 1, "ns": 10688227}
+3 head node/dense/png {"checksum": 4062696, "iterations": 264, "ns": 201829695}
+3 head node/graphics/png {"checksum": 51986760, "iterations": 840, "ns": 201389430}
+3 head node/barcodes/png {"checksum": 37628512, "iterations": 608, "ns": 200000392}
+3 head node/bitmap-text/png {"checksum": 11882688, "iterations": 192, "ns": 206666914}
+3 head node/text/png {"checksum": 37133400, "iterations": 600, "ns": 202269744}
+3 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2224704}
+3 head go/dense/png {"checksum": 2339128, "iterations": 152, "ns": 209511000}
+3 head go/graphics/png {"checksum": 42084520, "iterations": 680, "ns": 202234581}
+3 head go/barcodes/png {"checksum": 28221384, "iterations": 456, "ns": 200866775}
+3 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 209773574}
+3 head go/text/png {"checksum": 22775152, "iterations": 368, "ns": 201964735}
+3 head graphics/total 1704 200147825
+3 head graphics/raster 2736 200297449
+3 head graphics/scene 4728 200052030
+3 head barcodes/total 992 200887586
+3 head barcodes/raster 2960 200446674
+3 head barcodes/scene 1464 200630540
+3 head bitmap-text/total 288 205316264
+3 head bitmap-text/raster 1328 200649739
+3 head bitmap-text/scene 360 204302951
+3 head text/total 944 200532072
+3 head text/raster 2544 200617330
+3 head text/scene 1384 200456648
+4 head text/scene 1400 200426232
+4 head text/raster 2536 200187819
+4 head text/total 968 200410019
+4 head bitmap-text/scene 360 203795497
+4 head bitmap-text/raster 1304 200073335
+4 head bitmap-text/total 288 204229246
+4 head barcodes/scene 1448 200983395
+4 head barcodes/raster 2896 200443679
+4 head barcodes/total 984 200308569
+4 head graphics/scene 4696 200235881
+4 head graphics/raster 2728 200054262
+4 head graphics/total 1648 200553322
+4 head go/text/png {"checksum": 22775152, "iterations": 368, "ns": 200626791}
+4 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 207363570}
+4 head go/barcodes/png {"checksum": 28221384, "iterations": 456, "ns": 200749679}
+4 head go/graphics/png {"checksum": 42084520, "iterations": 680, "ns": 200287795}
+4 head go/dense/png {"checksum": 2339128, "iterations": 152, "ns": 209633130}
+4 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2279347}
+4 head node/text/png {"checksum": 36638288, "iterations": 592, "ns": 202420416}
+4 head node/bitmap-text/png {"checksum": 11387576, "iterations": 184, "ns": 200284415}
+4 head node/barcodes/png {"checksum": 38123624, "iterations": 616, "ns": 202388158}
+4 head node/graphics/png {"checksum": 51986760, "iterations": 840, "ns": 200204485}
+4 head node/dense/png {"checksum": 4185808, "iterations": 272, "ns": 201283687}
+4 head node/initialize {"checksum": 1, "iterations": 1, "ns": 10511634}
+5 head node/initialize {"checksum": 1, "iterations": 1, "ns": 10475901}
+5 head node/dense/png {"checksum": 4185808, "iterations": 272, "ns": 204739964}
+5 head node/graphics/png {"checksum": 50996536, "iterations": 824, "ns": 200557295}
+5 head node/barcodes/png {"checksum": 38123624, "iterations": 616, "ns": 200530965}
+5 head node/bitmap-text/png {"checksum": 11882688, "iterations": 192, "ns": 206671110}
+5 head node/text/png {"checksum": 35152952, "iterations": 568, "ns": 202048995}
+5 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2331183}
+5 head go/dense/png {"checksum": 2339128, "iterations": 152, "ns": 209344668}
+5 head go/graphics/png {"checksum": 42084520, "iterations": 680, "ns": 201964903}
+5 head go/barcodes/png {"checksum": 28716496, "iterations": 464, "ns": 201650231}
+5 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 209603967}
+5 head go/text/png {"checksum": 22775152, "iterations": 368, "ns": 202432311}
+5 head graphics/total 1680 200514619
+5 head graphics/raster 2736 200327248
+5 head graphics/scene 4704 200185075
+5 head barcodes/total 992 200835772
+5 head barcodes/raster 2912 200077353
+5 head barcodes/scene 1432 200734550
+5 head bitmap-text/total 288 204845047
+5 head bitmap-text/raster 1312 200777875
+5 head bitmap-text/scene 360 204507098
+5 head text/total 976 200720268
+5 head text/raster 2544 200553719
+5 head text/scene 1344 200164223
+6 head text/scene 1360 200465490
+6 head text/raster 2536 200367709
+6 head text/total 968 200416112
+6 head bitmap-text/scene 352 200435150
+6 head bitmap-text/raster 1312 200378735
+6 head bitmap-text/total 288 203985544
+6 head barcodes/scene 1464 200892969
+6 head barcodes/raster 2912 200530113
+6 head barcodes/total 1000 200750795
+6 head graphics/scene 4728 200028249
+6 head graphics/raster 2752 200112090
+6 head graphics/total 1712 200330731
+6 head go/text/png {"checksum": 23270264, "iterations": 376, "ns": 202688722}
+6 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 209490497}
+6 head go/barcodes/png {"checksum": 28716496, "iterations": 464, "ns": 202752138}
+6 head go/graphics/png {"checksum": 42084520, "iterations": 680, "ns": 201342591}
+6 head go/dense/png {"checksum": 2339128, "iterations": 152, "ns": 208438125}
+6 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2568782}
+6 head node/text/png {"checksum": 37133400, "iterations": 600, "ns": 201530613}
+6 head node/bitmap-text/png {"checksum": 11882688, "iterations": 192, "ns": 206123641}
+6 head node/barcodes/png {"checksum": 37628512, "iterations": 608, "ns": 200894388}
+6 head node/graphics/png {"checksum": 51491648, "iterations": 832, "ns": 200389340}
+6 head node/dense/png {"checksum": 4185808, "iterations": 272, "ns": 203569405}
+6 head node/initialize {"checksum": 1, "iterations": 1, "ns": 10493287}
+7 head node/initialize {"checksum": 1, "iterations": 1, "ns": 10123262}
+7 head node/dense/png {"checksum": 4062696, "iterations": 264, "ns": 200793156}
+7 head node/graphics/png {"checksum": 51986760, "iterations": 840, "ns": 200656812}
+7 head node/barcodes/png {"checksum": 37133400, "iterations": 600, "ns": 200965615}
+7 head node/bitmap-text/png {"checksum": 11882688, "iterations": 192, "ns": 206980367}
+7 head node/text/png {"checksum": 34162728, "iterations": 552, "ns": 201945776}
+7 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2467706}
+7 head go/dense/png {"checksum": 2216016, "iterations": 144, "ns": 201103224}
+7 head go/graphics/png {"checksum": 41589408, "iterations": 672, "ns": 201976432}
+7 head go/barcodes/png {"checksum": 28221384, "iterations": 456, "ns": 200653050}
+7 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 209618965}
+7 head go/text/png {"checksum": 22775152, "iterations": 368, "ns": 201249395}
+7 head graphics/total 1696 200572549
+7 head graphics/raster 2760 200358708
+7 head graphics/scene 4616 200173559
+7 head barcodes/total 984 201265520
+7 head barcodes/raster 2912 200007170
+7 head barcodes/scene 1464 200090926
+7 head bitmap-text/total 288 205192568
+7 head bitmap-text/raster 1320 200923867
+7 head bitmap-text/scene 360 204310193
+7 head text/total 976 201155675
+7 head text/raster 2528 200326349
+7 head text/scene 1368 200893631
+8 head text/scene 1360 200356315
+8 head text/raster 2512 200586871
+8 head text/total 968 201429346
+8 head bitmap-text/scene 360 202736509
+8 head bitmap-text/raster 1304 200385939
+8 head bitmap-text/total 288 204966127
+8 head barcodes/scene 1456 200916005
+8 head barcodes/raster 2920 200136004
+8 head barcodes/total 1008 201490308
+8 head graphics/scene 4704 200277706
+8 head graphics/raster 2792 200253150
+8 head graphics/total 1600 200193169
+8 head go/text/png {"checksum": 23270264, "iterations": 376, "ns": 203454302}
+8 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 209693598}
+8 head go/barcodes/png {"checksum": 28716496, "iterations": 464, "ns": 202074919}
+8 head go/graphics/png {"checksum": 42084520, "iterations": 680, "ns": 201607042}
+8 head go/dense/png {"checksum": 2339128, "iterations": 152, "ns": 208131339}
+8 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2479025}
+8 head node/text/png {"checksum": 36638288, "iterations": 592, "ns": 201987309}
+8 head node/bitmap-text/png {"checksum": 11882688, "iterations": 192, "ns": 207307529}
+8 head node/barcodes/png {"checksum": 38618736, "iterations": 624, "ns": 201512204}
+8 head node/graphics/png {"checksum": 52481872, "iterations": 848, "ns": 200668126}
+8 head node/dense/png {"checksum": 4185808, "iterations": 272, "ns": 205356759}
+8 head node/initialize {"checksum": 1, "iterations": 1, "ns": 9991259}
+9 head node/initialize {"checksum": 1, "iterations": 1, "ns": 10343738}
+9 head node/dense/png {"checksum": 4185808, "iterations": 272, "ns": 202762952}
+9 head node/graphics/png {"checksum": 51986760, "iterations": 840, "ns": 200014353}
+9 head node/barcodes/png {"checksum": 38618736, "iterations": 624, "ns": 202106205}
+9 head node/bitmap-text/png {"checksum": 11387576, "iterations": 184, "ns": 201084762}
+9 head node/text/png {"checksum": 36638288, "iterations": 592, "ns": 201087695}
+9 head go/initialize {"checksum": 1, "iterations": 1, "ns": 2384437}
+9 head go/dense/png {"checksum": 2339128, "iterations": 152, "ns": 210343219}
+9 head go/graphics/png {"checksum": 42084520, "iterations": 680, "ns": 200710549}
+9 head go/barcodes/png {"checksum": 28716496, "iterations": 464, "ns": 202049190}
+9 head go/bitmap-text/png {"checksum": 8912016, "iterations": 144, "ns": 207870133}
+9 head go/text/png {"checksum": 23270264, "iterations": 376, "ns": 204129158}
+9 head graphics/total 1728 200757057
+9 head graphics/raster 2760 200268244
+9 head graphics/scene 4760 200153872
+9 head barcodes/total 968 200604278
+9 head barcodes/raster 2904 200521414
+9 head barcodes/scene 1480 200215635
+9 head bitmap-text/total 288 202343656
+9 head bitmap-text/raster 1328 200985781
+9 head bitmap-text/scene 360 201999791
+9 head text/total 984 200374894
+9 head text/raster 2552 200120492
+9 head text/scene 1392 200244929
